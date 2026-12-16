@@ -1,5 +1,5 @@
 <h1 align="center">
-  EJERCICIOS TEMA 2
+  EJERCICIOS TEMA 3
 </h1>
 
 <div align="center">   
